@@ -15,17 +15,15 @@ logs/
 *.log
 
 # Local environment / secrets
-.env
-.env.*
 !.env.example
 
 # Editor / OS
 .DS_Store
 .idea/
-.vscode/
 *.swp
 
 # Tooling artifacts
 .codex
 .cache/
 coverage/
+config.bat
